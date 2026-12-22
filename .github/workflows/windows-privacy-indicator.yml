@@ -103,6 +103,11 @@ jobs:
         with:
           version: ${{ env.LLVM_VERSION }}
 
+      # Some windows-2022 images ship without unzip, which flutter-action needs.
+      - name: Ensure unzip
+        shell: bash
+        run: command -v unzip || choco install unzip -y --no-progress
+
       - name: Install flutter
         id: flutter
         # arm64 builds with FLUTTER_WINDOWS_ARM_VERSION (>=3.44); x64 stays on FLUTTER_VERSION.
