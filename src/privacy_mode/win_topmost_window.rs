@@ -429,7 +429,7 @@ fn wait_find_privacy_hwnds(msecs: u128) -> ResultType<Vec<HWND>> {
     wait_find_privacy_hwnds_impl(msecs, false)
 }
 
-fn wait_find_visible_privacy_hwnds(msecs: u128) -> ResultType<Vec<HWND>> {
+pub(super) fn wait_find_visible_privacy_hwnds(msecs: u128) -> ResultType<Vec<HWND>> {
     wait_find_privacy_hwnds_impl(msecs, true)
 }
 
