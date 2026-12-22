@@ -27,10 +27,10 @@ use winapi::{
 };
 
 const CLASS_NAME: &str = "RustDeskPrivacyIndicatorClass";
-const TEXT: &str = "Монитор виден";
+const TEXT: &str = "Режим конфиденциальности выключен";
 const POLL_INTERVAL_MILLIS: u32 = 500;
 const BASE_DPI: i32 = 96;
-const WIDTH: i32 = 170;
+const WIDTH: i32 = 340;
 const HEIGHT: i32 = 34;
 const MARGIN: i32 = 12;
 const FONT_HEIGHT: i32 = 18;
