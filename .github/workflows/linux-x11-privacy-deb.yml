@@ -5,7 +5,7 @@ name: Linux x86_64 deb (x11 privacy mode)
 on:
   workflow_dispatch:
   push:
-    branches: [feat/linux-x11-privacy-mode]
+    branches: [feat/linux-x11-privacy-mode, feat/linux-x11-privacy-mode-ubuntu]
 
 env:
   SCITER_RUST_VERSION: "1.75" # https://github.com/rustdesk/rustdesk/discussions/7503, also 1.78 has ABI change which causes our sciter version not working, https://blog.rust-lang.org/2024/03/30/i128-layout-update.html

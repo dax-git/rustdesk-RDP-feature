@@ -302,6 +302,9 @@ const LOCKERS: &[(&str, &str, &[&str])] = &[
     ),
     ("org.gnome.ScreenSaver", "/org/gnome/ScreenSaver", &[]),
     ("org.mate.ScreenSaver", "/org/mate/ScreenSaver", &[]),
+    // XFCE (xfce4-screensaver, e.g. Ubuntu + XFCE). It owns none of the names above, and it locks
+    // inside the session's own X display, so the lock screen is what the remote side sees.
+    ("org.xfce.ScreenSaver", "/org/xfce/ScreenSaver", &[]),
     (
         "org.freedesktop.ScreenSaver",
         "/org/freedesktop/ScreenSaver",
